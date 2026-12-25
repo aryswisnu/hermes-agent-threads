@@ -1,0 +1,5 @@
+name: agent-threads
+version: "0.1.0"
+description: Every agent's threads in one Hermes Desktop list, grouped by what needs you.
+author: aryswisnu
+requires_hermes: ">=1.1.1"
